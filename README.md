@@ -4,7 +4,7 @@
 
 - **Name:** Bhavika Sahu
 - **Roll Number:** RU-25-10387
-- **Course:** B.Tech CSE (AI & ML)
+- **Course:** B.Tech CSE (AI & ML) in Association With IBM
 - **Subject:** Python Programming
 - **Academic Session:** 2026–27
 
